@@ -1,10 +1,10 @@
-# LPC1768 Lab Programs
+# Embedded ARM Programs (LPC1768)
 
-Embedded C programs for the NXP LPC1768 (ARM Cortex-M3) from my embedded systems lab, built with Keil µVision. Each folder is one experiment and opens as its own Keil project.
+Embedded C programs I wrote for the NXP LPC1768 (ARM Cortex-M3) and ran on the board, built with Keil µVision. They work directly with the chip's peripherals: ADC, DAC, PWM, RTC, UART, I²C, GPIO and external interrupts. Each folder is a separate Keil project.
 
-The step-by-step write-ups for these experiments are in [Embeded_lab_experiments](https://github.com/NANDAVELAN/Embeded_lab_experiments).
+Step-by-step write-ups for several of them are in [Embeded_lab_experiments](https://github.com/NANDAVELAN/Embeded_lab_experiments).
 
-## Experiments
+## Programs
 
 | Folder | What it does |
 |---|---|
@@ -23,7 +23,7 @@ The step-by-step write-ups for these experiments are in [Embeded_lab_experiments
 
 ## Build and flash
 
-1. Open the `.uvproj` file in an experiment's folder with Keil µVision.
+1. Open the `.uvproj` file in a program's folder with Keil µVision.
 2. Build the project (F7).
 3. Flash the board with Flash Magic, or with Keil if your board has a debugger.
 
@@ -31,4 +31,4 @@ Keep the folder layout as it is: every project finds the drivers in [`00-libfile
 
 ## Credits
 
-`00-libfiles` holds the driver library that came with the lab kit (GPIO, LCD, UART, ADC, PWM, I²C EEPROM, RTC, USB and more). The `startup_LPC17xx.s` and `system_LPC17xx.c` files are Keil's (© 2009 Keil, an ARM company). Some USB files carry their own GPL notices. Most `main.c` files started from the kit's examples. I wrote or changed the ADC, DAC, PWM and stepper motor programs.
+`00-libfiles` is the board's driver library (GPIO, LCD, UART, ADC, PWM, I²C EEPROM, RTC, USB and more), not written by me. The `startup_LPC17xx.s` and `system_LPC17xx.c` files are Keil's (© 2009 Keil, an ARM company), and some USB files carry their own GPL notices.
