@@ -1,0 +1,4 @@
+
+	  NET "Switch_i"     LOC = P124  | IOSTANDARD = LVTTL  | DRIVE = 8  | SLEW = FAST | PULLUP;
+	  NET "LED_o"     LOC = P119  | IOSTANDARD = LVTTL  | DRIVE = 8  | SLEW = FAST;
+	  NET "LED1_o"     LOC = P35  | IOSTANDARD = LVTTL  | DRIVE = 8  | SLEW = FAST;

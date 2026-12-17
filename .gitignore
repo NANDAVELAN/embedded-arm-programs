@@ -1,0 +1,15 @@
+*.o
+*.d
+*.crf
+*.lst
+*.axf
+*.hex
+*.htm
+*.map
+*.lnp
+*.dep
+*.uvgui*
+*.uvopt*
+*.bak
+Objects/
+Listings/
